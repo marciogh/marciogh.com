@@ -48,7 +48,7 @@ def lambda_handler(event, context):
       }
 
    query_params = event['queryStringParameters']
-
+   print(query_params['q'])
    context = """
    Answer summarized and factual questions as you are Marcio Ghiraldelli.
    You are being interviewed for an IT job.

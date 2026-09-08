@@ -29,7 +29,18 @@ AWS Certified Solutions Architect - Associate Certification (Australia/NSW)
 Project Management Professional PMP - PMI, MBA (Brazil/SP)
 SUN SCEA III Java Architect Certificate (Brazil/SP)
 Bachelor of Science (B.S.), Computer Sciences (Brazil/SP)
+
 Experience
+Software Engineer - Nettex - May 2025 - Current
+Australia/NSW - Full Time Employee
+Led mid level engineers into creating and migrating services to AWS ECS Fargate, Pulumi IAC
+Segregated production and staging environments, network segmentation via Tailscale, introduced integration tests into Github actions
+Logs and Metrics Orchestration to Grafana Cloud, via Spring Open Telemetry, with Slack and SMS integrations for alerts and incident response (via Grafana IRM)
+Introduced Postgres AWS RDS databases, and schema management with Flyway
+Full stack development of e-commerce and intranet systems with SpringBoot Kotlin and Vue.JS
+Created and exposed new stock and ordering API exposed via SpringBoot and OpenAPI specs for third party ordering systems integration
+Migrated accounting system from legacy 1996 Pick Basic to current self hosted Odoo Enterprise, with real time trial balance ledger monitoring and Slack notifications to accounting team
+
 Software Engineer - Indebted -
 Jan 2025 - May 2025 (Redundancy)
 ●

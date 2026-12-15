@@ -1,35 +1,95 @@
-body {
-  margin: 20px;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/hanken-grotesk';
+
+/* The red comes from the shirt in the photo. The panel is white in both themes. */
+:root {
+  --page: #fbfcfc;
+  --ink: #10222b;
+  --muted: #51656f;
+  --line: #c9d5da;
+  --panel: #ffffff;
+  --panel-line: #d3dce0;
+  --panel-ink: #10222b;
+  --accent: #c4161c;
+  --on-accent: #ffffff;
 }
 
-body {
-  min-height: 100vh;
-  margin: 0;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0c1a21;
+    --ink: #e4edf0;
+    --muted: #9db0b9;
+    --line: #2c424d;
+    --accent: #ff7a70;
+    --on-accent: #26090a;
+  }
 }
 
-header {
-  background: lightcyan;
-  min-height: 50px;
-  background: #993333;
-  border-bottom: 5px solid #000000;
+@theme inline {
+  --color-page: var(--page);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+  --color-panel-line: var(--panel-line);
+  --color-panel-ink: var(--panel-ink);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-sans: 'Hanken Grotesk Variable', system-ui, sans-serif;
 }
 
-header a {
-  color: whitesmoke;
-  text-decoration: none;
-  font-weight: bold;
+@layer base {
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  /* The panel stays light in dark mode, so its focus ring must stay dark. */
+  .on-panel :focus-visible {
+    outline-color: var(--panel-ink);
+  }
 }
 
-body {
-  display: flex;
-  flex-direction: column;
-}
-
-main {
-  flex: 1;
+/* Markdown written by the model. */
+@layer components {
+  .answer {
+    @apply text-[1.0625rem] leading-relaxed;
+  }
+  .answer > * + * {
+    @apply mt-3;
+  }
+  .answer a {
+    @apply text-accent underline underline-offset-3;
+  }
+  .answer ul {
+    @apply list-disc space-y-1.5 pl-5 marker:text-accent;
+  }
+  .answer ol {
+    @apply list-decimal space-y-1.5 pl-5 marker:text-muted;
+  }
+  .answer :is(h1, h2, h3, h4) {
+    @apply font-semibold;
+  }
+  .answer code {
+    @apply rounded-sm bg-line/40 px-1 py-0.5 text-[0.9em];
+  }
+  .answer pre {
+    @apply overflow-x-auto rounded-md bg-line/30 p-3 text-sm;
+  }
+  .answer pre code {
+    @apply bg-transparent p-0;
+  }
+  .answer table {
+    @apply block overflow-x-auto;
+  }
+  .answer :is(th, td) {
+    @apply border-b border-line py-1.5 pr-4 text-left align-top;
+  }
 }

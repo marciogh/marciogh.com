@@ -1,0 +1,29 @@
+{
+  "name": "marciogh-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "tsx watch src/dev.ts",
+    "build": "node build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent": "^3.1191.0",
+    "@aws-sdk/client-bedrock-agent-runtime": "^3.1191.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1191.0",
+    "@aws-sdk/client-dynamodb": "^3.1191.0",
+    "@aws-sdk/lib-dynamodb": "^3.1191.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

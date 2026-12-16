@@ -2,8 +2,8 @@ import blogger from './assets/links/blogger.png'
 import github from './assets/links/github.png'
 import linkedin from './assets/links/linkedin.png'
 import medium from './assets/links/medium.png'
-import twitter from './assets/links/twitter.png'
 import wordpress from './assets/links/wordpress.png'
+import x from './assets/links/x.svg'
 import youtube from './assets/links/youtube.png'
 import photo from './assets/marcio.webp'
 
@@ -12,7 +12,7 @@ const LINKS = [
   ['GitHub', 'https://github.com/marciogh', github],
   ['Medium', 'https://medium.com/@marcioghiraldelli', medium],
   ['YouTube', 'https://www.youtube.com/user/marciogh/videos', youtube],
-  ['X (Twitter)', 'https://twitter.com/marciogh', twitter],
+  ['X', 'https://x.com/marciogh', x],
   ['WordPress', 'https://marciogh.wordpress.com/', wordpress],
   ['Blogger', 'https://marcio-gh.blogspot.com/', blogger],
 ] as const
